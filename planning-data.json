@@ -4897,10 +4897,13 @@
     },
     "7_2027_0_9": {
       "code": "indispo"
+    },
+    "2_2027_2_22": {
+      "code": "M"
     }
   },
   "year": 2027,
-  "month": 0,
+  "month": 2,
   "workShifts": [
     {
       "code": "M",
@@ -5247,5 +5250,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1795899009412
+  "lastModified": 1796020804986
 }
