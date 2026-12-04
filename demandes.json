@@ -416,9 +416,9 @@
       "date_debut": "2027-10-23",
       "date_fin": "2027-10-31",
       "message": "",
-      "statut": "en_attente",
+      "statut": "acceptee",
       "recu_le": "02/12/2026 à 07:23",
-      "traite_le": null
+      "traite_le": "04/12/2026 à 14:23"
     }
   ],
   "processed_ids": [
@@ -458,5 +458,5 @@
     "d_1795708141988",
     "d_1796192593281"
   ],
-  "updated_at": "2026-12-02T06:23:13.298Z"
+  "updated_at": "2026-12-04T13:23:24.499Z"
 }
