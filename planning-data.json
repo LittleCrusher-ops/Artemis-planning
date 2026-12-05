@@ -5119,9 +5119,6 @@
         }
       ],
       "label": "Perso"
-    },
-    "2_2027_9_23": {
-      "code": "indispo"
     }
   },
   "year": 2027,
@@ -5474,5 +5471,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796466501427
+  "lastModified": 1796466498327
 }
