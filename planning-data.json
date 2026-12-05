@@ -4123,9 +4123,6 @@
     "8_2026_11_15": {
       "code": "S1"
     },
-    "5_2026_11_25": {
-      "code": "JD"
-    },
     "4_2026_11_25": {
       "code": "custom",
       "start": "21:00",
@@ -5001,8 +4998,8 @@
       "code": "indispo"
     }
   },
-  "year": 2027,
-  "month": 0,
+  "year": 2026,
+  "month": 11,
   "workShifts": [
     {
       "code": "M",
@@ -5349,5 +5346,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796447025990
+  "lastModified": 1796450098734
 }
