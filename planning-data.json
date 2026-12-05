@@ -5113,6 +5113,18 @@
         }
       ],
       "label": "Perso"
+    },
+    "5_2027_1_24": {
+      "code": "custom",
+      "start": "18:00",
+      "end": "00:00",
+      "segments": [
+        {
+          "start": "18:00",
+          "end": "00:00"
+        }
+      ],
+      "label": "Perso"
     }
   },
   "year": 2027,
@@ -5465,5 +5477,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796453112390
+  "lastModified": 1796453158120
 }
