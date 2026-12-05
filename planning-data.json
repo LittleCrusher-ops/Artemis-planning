@@ -4996,6 +4996,18 @@
     },
     "8_2027_0_12": {
       "code": "indispo"
+    },
+    "5_2026_11_25": {
+      "code": "custom",
+      "start": "15:00",
+      "end": "00:00",
+      "segments": [
+        {
+          "start": "15:00",
+          "end": "00:00"
+        }
+      ],
+      "label": "Perso"
     }
   },
   "year": 2026,
@@ -5346,5 +5358,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796450098734
+  "lastModified": 1796450117422
 }
