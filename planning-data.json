@@ -5125,10 +5125,13 @@
         }
       ],
       "label": "Perso"
+    },
+    "7_2027_0_21": {
+      "code": "N"
     }
   },
   "year": 2027,
-  "month": 1,
+  "month": 0,
   "workShifts": [
     {
       "code": "M",
@@ -5477,5 +5480,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796453158120
+  "lastModified": 1796453362453
 }
