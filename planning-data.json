@@ -4997,11 +4997,11 @@
     "5_2026_11_25": {
       "code": "custom",
       "start": "15:00",
-      "end": "00:00",
+      "end": "21:00",
       "segments": [
         {
           "start": "15:00",
-          "end": "00:00"
+          "end": "21:00"
         }
       ],
       "label": "Perso"
@@ -5367,5 +5367,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796450144436
+  "lastModified": 1796450283229
 }
