@@ -5101,6 +5101,18 @@
     },
     "7_2027_1_26": {
       "code": "S2"
+    },
+    "4_2027_1_3": {
+      "code": "custom",
+      "start": "18:00",
+      "end": "00:00",
+      "segments": [
+        {
+          "start": "18:00",
+          "end": "00:00"
+        }
+      ],
+      "label": "Perso"
     }
   },
   "year": 2027,
@@ -5453,5 +5465,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796452937507
+  "lastModified": 1796453112390
 }
