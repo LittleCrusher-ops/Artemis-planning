@@ -4722,7 +4722,10 @@
       "code": "S2"
     },
     "7_2027_0_1": {
-      "code": "SD"
+      "code": "JD"
+    },
+    "7_2027_0_2": {
+      "code": "NVS"
     }
   },
   "year": 2027,
@@ -5075,5 +5078,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796556788211
+  "lastModified": 1796556799462
 }
