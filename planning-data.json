@@ -4743,8 +4743,8 @@
       "code": "S2"
     }
   },
-  "year": 2026,
-  "month": 11,
+  "year": 2027,
+  "month": 0,
   "workShifts": [
     {
       "code": "M",
@@ -5093,5 +5093,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796556852299
+  "lastModified": 1796556826291
 }
