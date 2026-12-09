@@ -5116,6 +5116,18 @@
     },
     "4_2027_0_20": {
       "code": "JM"
+    },
+    "6_2027_0_13": {
+      "code": "custom",
+      "start": "18:00",
+      "end": "00:00",
+      "segments": [
+        {
+          "start": "18:00",
+          "end": "00:00"
+        }
+      ],
+      "label": "Perso"
     }
   },
   "year": 2027,
@@ -5529,5 +5541,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1796671116989
+  "lastModified": 1796793703661
 }
