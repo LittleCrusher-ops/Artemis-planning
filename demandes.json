@@ -452,9 +452,9 @@
       "date_debut": "2027-01-13",
       "date_fin": "2027-01-13",
       "message": "RDV Stomatologue avec Ilyana",
-      "statut": "en_attente",
+      "statut": "acceptee",
       "recu_le": "11/12/2026 à 09:12",
-      "traite_le": null
+      "traite_le": "15/12/2026 à 07:45"
     },
     {
       "id": "d_1797194012370",
@@ -510,5 +510,5 @@
     "d_1796976753188",
     "d_1797194012370"
   ],
-  "updated_at": "2026-12-13T20:33:32.447Z"
+  "updated_at": "2026-12-15T06:45:23.123Z"
 }
