@@ -467,6 +467,18 @@
       "statut": "acceptee",
       "recu_le": "13/12/2026 à 21:33",
       "traite_le": "15/12/2026 à 07:45"
+    },
+    {
+      "id": "d_1797439696790",
+      "demandeur": "David Jefferson",
+      "motif": "conge",
+      "dates_texte": "du 3 Mars 2027 au 7 Mars 2027",
+      "date_debut": "2027-03-03",
+      "date_fin": "2027-03-07",
+      "message": "Activité réserve",
+      "statut": "en_attente",
+      "recu_le": "16/12/2026 à 17:48",
+      "traite_le": null
     }
   ],
   "processed_ids": [
@@ -508,7 +520,8 @@
     "d_1796611047245",
     "d_1796611172884",
     "d_1796976753188",
-    "d_1797194012370"
+    "d_1797194012370",
+    "d_1797439696790"
   ],
-  "updated_at": "2026-12-15T06:45:39.325Z"
+  "updated_at": "2026-12-16T16:48:16.808Z"
 }
