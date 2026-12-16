@@ -4860,22 +4860,22 @@
       "code": "S2"
     },
     "3_2027_0_7": {
-      "code": "S2"
+      "code": "conge"
     },
     "3_2027_0_8": {
-      "code": "S2"
+      "code": "conge"
     },
     "3_2027_0_9": {
-      "code": "S2"
+      "code": "conge"
     },
     "3_2027_0_10": {
-      "code": "S2"
+      "code": "conge"
     },
     "3_2027_0_13": {
-      "code": "S2"
+      "code": "conge"
     },
     "3_2027_0_14": {
-      "code": "S2"
+      "code": "conge"
     },
     "3_2027_0_18": {
       "code": "S2"
@@ -5179,10 +5179,34 @@
     },
     "7_2027_6_31": {
       "code": "conge"
+    },
+    "3_2027_0_4": {
+      "code": "conge"
+    },
+    "3_2027_0_5": {
+      "code": "conge"
+    },
+    "3_2027_0_6": {
+      "code": "conge"
+    },
+    "3_2027_0_11": {
+      "code": "conge"
+    },
+    "3_2027_0_12": {
+      "code": "conge"
+    },
+    "3_2027_0_15": {
+      "code": "conge"
+    },
+    "3_2027_0_16": {
+      "code": "conge"
+    },
+    "3_2027_0_17": {
+      "code": "conge"
     }
   },
   "year": 2027,
-  "month": 6,
+  "month": 0,
   "workShifts": [
     {
       "code": "M",
@@ -5592,5 +5616,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1797317140830
+  "lastModified": 1797447779192
 }
