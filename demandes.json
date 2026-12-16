@@ -476,9 +476,9 @@
       "date_debut": "2027-10-24",
       "date_fin": "2027-10-29",
       "message": "Activité réserve",
-      "statut": "en_attente",
+      "statut": "acceptee",
       "recu_le": "16/12/2026 à 17:50",
-      "traite_le": null
+      "traite_le": "16/12/2026 à 22:08"
     }
   ],
   "processed_ids": [
@@ -523,5 +523,5 @@
     "d_1797194012370",
     "d_1797439823581"
   ],
-  "updated_at": "2026-12-16T16:50:23.596Z"
+  "updated_at": "2026-12-16T21:08:28.048Z"
 }
