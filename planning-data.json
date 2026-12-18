@@ -5621,10 +5621,15 @@
     },
     "0_2027_3_29": {
       "code": "M"
+    },
+    "0_2027_4_4": {
+      "code": "deleg",
+      "start": "10:00",
+      "end": "18:00"
     }
   },
   "year": 2027,
-  "month": 3,
+  "month": 4,
   "workShifts": [
     {
       "code": "M",
@@ -6037,5 +6042,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1797603419683
+  "lastModified": 1797603449177
 }
