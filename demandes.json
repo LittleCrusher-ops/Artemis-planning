@@ -503,6 +503,18 @@
       "statut": "en_attente",
       "recu_le": "18/12/2026 à 13:59",
       "traite_le": null
+    },
+    {
+      "id": "d_1797615325315",
+      "demandeur": "Delhaye Eddy",
+      "motif": "indisponibilite",
+      "dates_texte": "du 5 Février 2027 au 5 Février 2027",
+      "date_debut": "2027-02-05",
+      "date_fin": "2027-02-05",
+      "message": "Rdv orthodontiste avec Sohann. Si pas possible de me mettre en repos si vous pouvez me mettre du soir. RDV 10H45",
+      "statut": "en_attente",
+      "recu_le": "18/12/2026 à 18:35",
+      "traite_le": null
     }
   ],
   "processed_ids": [
@@ -547,7 +559,8 @@
     "d_1797194012370",
     "d_1797439823581",
     "d_1797549983337",
-    "d_1797598777791"
+    "d_1797598777791",
+    "d_1797615325315"
   ],
-  "updated_at": "2026-12-18T12:59:37.804Z"
+  "updated_at": "2026-12-18T17:35:25.331Z"
 }
