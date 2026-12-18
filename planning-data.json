@@ -5634,10 +5634,13 @@
     },
     "0_2027_1_26": {
       "code": "M"
+    },
+    "0_2027_2_30": {
+      "code": "M"
     }
   },
   "year": 2027,
-  "month": 1,
+  "month": 2,
   "workShifts": [
     {
       "code": "M",
@@ -6050,5 +6053,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1797603843097
+  "lastModified": 1797603925100
 }
