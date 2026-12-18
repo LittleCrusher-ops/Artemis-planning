@@ -5488,6 +5488,9 @@
     },
     "0_2027_8_12": {
       "code": "conge"
+    },
+    "0_2027_7_28": {
+      "code": "indispo"
     }
   },
   "year": 2027,
@@ -5904,5 +5907,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1797596300708
+  "lastModified": 1797596305811
 }
