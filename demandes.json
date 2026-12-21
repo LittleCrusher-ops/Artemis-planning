@@ -512,9 +512,9 @@
       "date_debut": "2027-02-05",
       "date_fin": "2027-02-05",
       "message": "Rdv orthodontiste avec Sohann. Si pas possible de me mettre en repos si vous pouvez me mettre du soir. RDV 10H45",
-      "statut": "en_attente",
+      "statut": "acceptee",
       "recu_le": "18/12/2026 à 18:35",
-      "traite_le": null
+      "traite_le": "21/12/2026 à 06:06"
     }
   ],
   "processed_ids": [
@@ -562,5 +562,5 @@
     "d_1797598777791",
     "d_1797615325315"
   ],
-  "updated_at": "2026-12-18T17:35:25.331Z"
+  "updated_at": "2026-12-21T05:06:33.648Z"
 }
