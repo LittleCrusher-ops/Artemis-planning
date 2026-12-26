@@ -5921,18 +5921,12 @@
     "4_2027_7_15": {
       "code": "ND"
     },
-    "8_2027_7_12": {
-      "code": "N"
-    },
-    "8_2027_8_5": {
-      "code": "conge"
-    },
     "8_2027_1_4": {
       "code": "indispo"
     }
   },
   "year": 2027,
-  "month": 8,
+  "month": 7,
   "workShifts": [
     {
       "code": "M",
@@ -6345,5 +6339,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1798294976025
+  "lastModified": 1798295013659
 }
