@@ -584,9 +584,9 @@
       "date_debut": "2027-07-16",
       "date_fin": "2027-07-18",
       "message": "Mariage",
-      "statut": "en_attente",
+      "statut": "refusee",
       "recu_le": "26/12/2026 à 14:38",
-      "traite_le": null
+      "traite_le": "26/12/2026 à 15:20"
     }
   ],
   "processed_ids": [
@@ -640,5 +640,5 @@
     "d_1798291574417",
     "d_1798292331000"
   ],
-  "updated_at": "2026-12-26T13:38:51.071Z"
+  "updated_at": "2026-12-26T14:20:48.645Z"
 }
