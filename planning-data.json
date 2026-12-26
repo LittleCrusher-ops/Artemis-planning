@@ -5854,10 +5854,13 @@
     },
     "5_2027_7_15": {
       "code": "conge"
+    },
+    "8_2027_1_3": {
+      "code": "S2"
     }
   },
   "year": 2027,
-  "month": 7,
+  "month": 1,
   "workShifts": [
     {
       "code": "M",
@@ -6270,5 +6273,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1798272092319
+  "lastModified": 1798277140028
 }
