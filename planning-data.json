@@ -5992,10 +5992,13 @@
     },
     "8_2027_8_5": {
       "code": "conge"
+    },
+    "8_2027_1_4": {
+      "code": "indispo"
     }
   },
   "year": 2027,
-  "month": 8,
+  "month": 1,
   "workShifts": [
     {
       "code": "M",
@@ -6408,5 +6411,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1798292781723
+  "lastModified": 1798293188933
 }
