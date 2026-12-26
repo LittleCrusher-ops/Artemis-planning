@@ -587,6 +587,18 @@
       "statut": "refusee",
       "recu_le": "26/12/2026 à 14:38",
       "traite_le": "26/12/2026 à 15:20"
+    },
+    {
+      "id": "d_1798301611917",
+      "demandeur": "Aziz Karim",
+      "motif": "indisponibilite",
+      "dates_texte": "le 4 Février 2027",
+      "date_debut": "2027-02-04",
+      "date_fin": "2027-02-04",
+      "message": "Prévision de l'hospitalisation de ma conjointe le 05/02/2027",
+      "statut": "en_attente",
+      "recu_le": "26/12/2026 à 17:13",
+      "traite_le": null
     }
   ],
   "processed_ids": [
@@ -638,7 +650,8 @@
     "d_1797922322093",
     "d_1797923724053",
     "d_1798291574417",
-    "d_1798292331000"
+    "d_1798292331000",
+    "d_1798301611917"
   ],
-  "updated_at": "2026-12-26T14:20:48.645Z"
+  "updated_at": "2026-12-26T16:13:31.946Z"
 }
