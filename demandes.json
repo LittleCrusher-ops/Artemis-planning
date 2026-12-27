@@ -611,6 +611,18 @@
       "statut": "acceptee",
       "recu_le": "26/12/2026 à 23:40",
       "traite_le": "27/12/2026 à 07:21"
+    },
+    {
+      "id": "d_1798390222986",
+      "demandeur": "Devalckenaere Bastien",
+      "motif": "conge",
+      "dates_texte": "du 10 Avril 2027 au 18 Avril 2027",
+      "date_debut": "2027-04-10",
+      "date_fin": "2027-04-18",
+      "message": "",
+      "statut": "en_attente",
+      "recu_le": "27/12/2026 à 17:50",
+      "traite_le": null
     }
   ],
   "processed_ids": [
@@ -664,7 +676,8 @@
     "d_1798291574417",
     "d_1798292331000",
     "d_1798301813212",
-    "d_1798324835772"
+    "d_1798324835772",
+    "d_1798390222986"
   ],
-  "updated_at": "2026-12-27T06:21:31.433Z"
+  "updated_at": "2026-12-27T16:50:23.005Z"
 }
