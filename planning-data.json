@@ -6079,6 +6079,9 @@
       "code": "deleg",
       "start": "10:00",
       "end": "18:00"
+    },
+    "0_2027_10_21": {
+      "code": "M"
     }
   },
   "year": 2027,
@@ -6495,5 +6498,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1798357347059
+  "lastModified": 1798357373488
 }
