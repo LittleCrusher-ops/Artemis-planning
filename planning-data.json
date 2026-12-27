@@ -6071,6 +6071,11 @@
     },
     "1_2027_3_18": {
       "code": "indispo"
+    },
+    "0_2027_3_7": {
+      "code": "deleg",
+      "start": "10:00",
+      "end": "18:00"
     }
   },
   "year": 2027,
@@ -6487,5 +6492,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1798354026336
+  "lastModified": 1798354037096
 }
