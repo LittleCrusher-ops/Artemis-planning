@@ -4245,9 +4245,6 @@
       "start": "10:00",
       "end": "16:00"
     },
-    "7_2027_1_9": {
-      "code": "indispo"
-    },
     "0_2027_2_15": {
       "code": "conge"
     },
@@ -6769,5 +6766,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1798364175922
+  "lastModified": 1798364249271
 }
