@@ -6480,6 +6480,18 @@
     },
     "6_2027_3_18": {
       "code": "conge"
+    },
+    "0_2027_1_24": {
+      "code": "custom",
+      "start": "12:00",
+      "end": "18:00",
+      "segments": [
+        {
+          "start": "12:00",
+          "end": "18:00"
+        }
+      ],
+      "label": "Perso"
     }
   },
   "year": 2027,
@@ -6896,5 +6908,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1798446038183
+  "lastModified": 1798446057826
 }
