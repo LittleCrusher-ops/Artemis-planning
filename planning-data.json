@@ -7025,7 +7025,8 @@
         "SD",
         "S2",
         "NVS",
-        "ND"
+        "ND",
+        "N"
       ],
       "exclusif": false,
       "maxSemaine": null
@@ -7214,5 +7215,5 @@
       "label": "Toussaint"
     }
   ],
-  "lastModified": 1798456007833
+  "lastModified": 1798456013975
 }
