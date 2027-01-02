@@ -623,6 +623,18 @@
       "statut": "acceptee",
       "recu_le": "27/12/2026 à 17:50",
       "traite_le": "28/12/2026 à 06:19"
+    },
+    {
+      "id": "d_1798887783041",
+      "demandeur": "Jomen Mickaël",
+      "motif": "indisponibilite",
+      "dates_texte": "du 19 Juin 2027 au 20 Juin 2027",
+      "date_debut": "2027-06-19",
+      "date_fin": "2027-06-20",
+      "message": "Demande de week-end non travaillé.",
+      "statut": "en_attente",
+      "recu_le": "02/01/2027 à 12:03",
+      "traite_le": null
     }
   ],
   "processed_ids": [
@@ -677,7 +689,8 @@
     "d_1798292331000",
     "d_1798301813212",
     "d_1798324835772",
-    "d_1798390222986"
+    "d_1798390222986",
+    "d_1798887783041"
   ],
-  "updated_at": "2026-12-28T15:48:19.825Z"
+  "updated_at": "2027-01-02T11:03:03.060Z"
 }
